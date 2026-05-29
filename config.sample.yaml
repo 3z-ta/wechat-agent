@@ -1,0 +1,82 @@
+# ============================================================
+# WeChat Agent Configuration (Sample)
+# Copy this file to config.yaml and fill in your actual values
+# ============================================================
+
+app:
+  name: "wechat_agent"
+  debug: false
+  log_level: "INFO"
+  log_dir: "./logs"
+  data_dir: "./data"
+  output_dir: "./output"
+
+dashscope:
+  api_key: "${DASHSCOPE_API_KEY}"
+  models:
+    daily: "qwen-plus"
+    premium: "qwen-max"
+    draft: "qwen-turbo"
+  embedding:
+    model: "text-embedding-v3"
+    dimension: 1024
+  generation:
+    max_tokens: 2000
+    temperature: 0.8
+    top_p: 0.9
+
+wechat:
+  dry_run: true
+  app_id: "${WECHAT_APP_ID}"
+  app_secret: "${WECHAT_APP_SECRET}"
+  account_type: "subscription"
+  token_refresh_buffer_minutes: 30
+  auto_publish: false
+  publish_delay_minutes: 60
+  max_articles_per_day: 3
+
+schedule:
+  daily_run_time: "09:00"
+  timezone: "Asia/Shanghai"
+
+knowledge_base:
+  directory: "./knowledge_base"
+  chunking:
+    strategy: "semantic"
+    chunk_size: 800
+    chunk_overlap: 200
+  supported_extensions:
+    - ".md"
+    - ".pdf"
+    - ".docx"
+    - ".txt"
+  auto_ingest: false
+  watch_interval_seconds: 3600
+
+diversity:
+  articles_per_day: 3
+  topic_cooldown_days: 7
+  styles:
+    - tutorial
+    - case_study
+    - qa_format
+    - listicle
+    - news_brief
+    - deep_dive
+    - comparison
+    - story_driven
+  audiences:
+    - novice
+    - technical
+    - business
+    - general
+  dedup:
+    enabled: true
+    minhash_permutations: 128
+    similarity_threshold: 0.6
+    lookback_days: 90
+
+dashboard:
+  enabled: true
+  host: "127.0.0.1"
+  port: 8501

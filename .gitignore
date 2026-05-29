@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project data (runtime)
+data/
+logs/
+output/
+*.db
+
+# Config with secrets
+config.yaml
+
+# OS
+.DS_Store
+Thumbs.db

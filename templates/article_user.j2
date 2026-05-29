@@ -1,0 +1,19 @@
+Topic: {{ topic }}
+
+Reference Materials (from company product knowledge base):
+{% for chunk in chunks %}
+---
+Source: {{ chunk.source }}
+{{ chunk.content }}
+---
+{% endfor %}
+
+Please write a complete WeChat Official Account article based on the above reference materials.
+
+Additional requirements:
+- **Title**: Engaging but not clickbait, within 20 Chinese characters
+- **Opening**: Grab the reader's attention within the first 3 sentences
+- **Body**: Support points with specific data, cases, or scenarios
+- **Knowledge base citations**: Reference or mention information from at least 2 of the provided materials
+- **Ending**: Clear summary or call to action
+- **Word count**: Strictly between 1200-2000 Chinese characters
