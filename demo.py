@@ -336,11 +336,6 @@ def demo():
     To run with real AI generation, configure your DashScope API Key in config.yaml.
     WeChat publishing supports Dry-Run mode for testing without a real account.
 
-  For interview presentation:
-    1. Run this demo: python demo.py
-    2. Show the README.md architecture diagram
-    3. Open the Streamlit dashboard: python run.py dashboard
-    4. Walk through: knowledge base -> RAG -> diversity -> generation -> review
 """)
 
 
